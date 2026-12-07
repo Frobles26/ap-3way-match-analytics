@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+data/*
+!data/sample/
+transform/target/
+transform/logs/
+transform/dbt_packages/
+.env

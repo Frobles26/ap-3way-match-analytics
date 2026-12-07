@@ -1,0 +1,7 @@
+dbt-core==1.12.8
+dbt-postgres==1.11.0
+dlt==1.33.0
+openpyxl==3.1.5
+pandas==3.1.2
+psycopg2-binary==2.9.13
+pytest==9.2.0
